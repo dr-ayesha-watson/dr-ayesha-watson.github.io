@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dr. Ayesha Watson — nonprofit executive, behavioral health professional, educator, author, speaker, and community advocate." />
+  <meta name="theme-color" content="#123B6D" />
+  <title>Dr. Ayesha Watson</title>
+  <style>
+    :root{--navy:#123B6D;--navy2:#174F8A;--gold:#C62828;--cream:#F1F7F3;--ink:#1E293B;--muted:#5F6B7A;--white:#fff;--line:#DCE5E1;--green:#16834A;--red:#C62828;--blue:#123B6D;--shadow:0 18px 48px rgba(18,59,109,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);line-height:1.65;background:#fff}a{color:inherit} .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(18,59,109,.97);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.04em;text-decoration:none;font-size:1.05rem}.brand span{color:var(--gold)}nav{display:flex;gap:22px;align-items:center}nav a{font-size:.88rem;color:#e6ebf2;text-decoration:none}nav a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid #718096;color:#fff;border-radius:8px;padding:8px 11px;font-size:1rem}
+    .hero{background:radial-gradient(circle at 82% 20%,rgba(198,40,40,.16),transparent 30%),linear-gradient(130deg,#123B6D 0%,#174F8A 68%,#16834A 100%);color:#fff;padding:100px 0 92px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(198,40,40,.25);border-radius:50%;right:-130px;bottom:-230px;box-shadow:0 0 0 35px rgba(22,131,74,.07),0 0 0 75px rgba(198,40,40,.05)}.eyebrow{color:var(--gold);font-weight:750;letter-spacing:.16em;text-transform:uppercase;font-size:.76rem}.hero h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(3rem,7vw,5.5rem);line-height:1.03;margin:16px 0 18px;max-width:850px}.hero h1 em{font-style:normal;color:#fff;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:5px;text-underline-offset:8px}.hero p{font-size:1.15rem;color:#e4eaf1;max-width:690px;margin:0 0 30px}.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-block;text-decoration:none;padding:12px 19px;border-radius:6px;font-weight:750;font-size:.92rem}.btn.primary{background:var(--red);color:#fff}.btn.outline{border:1px solid rgba(255,255,255,.55);color:#fff}.hero-note{margin-top:38px;color:#bdc9d6;font-size:.86rem;letter-spacing:.04em}
+    .stats{background:var(--cream);padding:28px 0}.statgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.stat{text-align:center;border-right:1px solid #DCE5E1}.stat:last-child{border:0}.stat strong{display:block;font:2rem Georgia,serif;color:var(--blue)}.stat span{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+    section{padding:82px 0}.section-head{max-width:720px;margin-bottom:38px}.kicker{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:#C62828;font-weight:800}.section-head h2{font:500 clamp(2.1rem,4vw,3.15rem)/1.12 Georgia,serif;color:var(--navy);margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}.aboutgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:start}.about-copy p{color:#536174}.quote{background:var(--cream);border-left:4px solid var(--gold);padding:25px 28px;font:italic 1.25rem/1.5 Georgia,serif;color:var(--navy);margin:8px 0 24px}.pillrow{display:flex;flex-wrap:wrap;gap:9px}.pill{border:1px solid var(--line);padding:7px 11px;border-radius:30px;color:#526074;font-size:.82rem;background:#fff}.featurebox{background:var(--navy);color:#fff;border-radius:12px;padding:30px;box-shadow:var(--shadow)}.featurebox h3{font:1.55rem Georgia,serif;margin:0 0 14px;color:#55B879}.featurebox ul{padding-left:20px;margin:0;color:#e0e7ef}.featurebox li{margin:9px 0}
+    .soft{background:var(--cream)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:25px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 22px rgba(18,59,109,.045)}.card .num{font:1.8rem Georgia,serif;color:var(--gold)}.card h3{font:1.28rem Georgia,serif;color:var(--navy);margin:8px 0}.card p{margin:0;color:var(--muted);font-size:.94rem}.timeline{border-left:2px solid #B7CFC1;margin-left:8px;padding-left:28px}.job{position:relative;padding:0 0 28px}.job:before{content:"";position:absolute;left:-35px;top:7px;width:12px;height:12px;background:var(--green);border:3px solid #fff;border-radius:50%;box-shadow:0 0 0 1px #9CC9AE}.job h3{margin:0;color:var(--navy);font-size:1.12rem}.job .meta{font-size:.86rem;color:#16834A;font-weight:750;margin:3px 0 8px}.job p{margin:0;color:var(--muted);font-size:.94rem}.job ul{margin:8px 0 0;padding-left:19px;color:var(--muted);font-size:.92rem}.job li{margin:4px 0}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:24px}.panel{background:#fff;border:1px solid var(--line);border-radius:10px;padding:27px}.panel h3{font:1.4rem Georgia,serif;color:var(--navy);margin:0 0 15px}.panel ul{padding-left:19px;color:var(--muted);margin:0}.panel li{margin:8px 0}.bookgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.book{border:1px solid var(--line);border-radius:10px;padding:25px;display:flex;gap:18px;align-items:flex-start}.bookmark{width:54px;min-width:54px;height:72px;background:var(--navy);border-radius:4px 8px 8px 4px;box-shadow:inset 5px 0 rgba(255,255,255,.1);display:grid;place-items:center;color:var(--gold);font:1.3rem Georgia,serif}.book h3{font:1.2rem Georgia,serif;color:var(--navy);margin:0 0 6px}.book p{margin:0;color:var(--muted);font-size:.9rem}
+    .contact{background:var(--navy);color:#fff}.contact .section-head h2{color:#fff}.contact .section-head p{color:#c7d1dc}.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contactitem{padding:17px 0;border-bottom:1px solid rgba(255,255,255,.15)}.contactitem small{display:block;color:var(--gold);text-transform:uppercase;letter-spacing:.12em;font-weight:800;font-size:.72rem}.contactitem a,.contactitem span{display:inline-block;color:#fff;text-decoration:none;font-size:1.05rem;margin-top:4px}.contactitem a:hover{color:var(--gold)}.contact-cta{background:#203a58;border:1px solid rgba(255,255,255,.13);border-radius:12px;padding:28px}.contact-cta h3{font:1.6rem Georgia,serif;margin:0 0 10px}.contact-cta p{color:#c7d1dc}.contact-cta .btn{margin-top:8px}
+    footer{background:#0d1929;color:#aeb9c7;padding:22px 0;font-size:.82rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:#fff}
+    @media(max-width:850px){nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--navy);padding:18px 22px 24px;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.aboutgrid,.split,.contactgrid{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,1120px)}.hero{padding:76px 0 68px}.hero p{font-size:1rem}.statgrid{grid-template-columns:repeat(2,1fr);row-gap:20px}.stat:nth-child(2){border:0}.cards,.bookgrid{grid-template-columns:1fr}section{padding:64px 0}.book{padding:20px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">DR. AYESHA <span>WATSON</span></a>
+    <button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Career</a><a href="#education">Education</a><a href="#leadership">Leadership</a><a href="#service">Service</a><a href="#books">Books</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="home">
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Professional Profile • Education • Community Impact</div>
+      <h1>Dr. Ayesha <em>Watson</em></h1>
+      <p>Nonprofit Executive · Behavioral Health Professional · Educator · Author · Speaker · Community Advocate</p>
+      <p>Connecting education, behavioral health, workforce development, and the performing arts to strengthen individuals, families, and communities.</p>
+      <div class="actions"><a class="btn primary" href="#about">Discover My Work</a><a class="btn outline" href="#contact">Connect With Ayesha</a></div>
+      <div class="hero-note">ATLANTA METRO • BEHAVIORAL HEALTH • EDUCATION • COMMUNITY IMPACT</div>
+    </div>
+  </section>
+  <div class="stats"><div class="wrap statgrid">
+    <div class="stat"><strong>20+ Years</strong><span>Human Services Experience</span></div>
+    <div class="stat"><strong>10+ Years</strong><span>Nonprofit Leadership</span></div>
+    <div class="stat"><strong>Statewide</strong><span>Georgia Program Experience</span></div>
+    <div class="stat"><strong>Multi-sector</strong><span>Education & Community Work</span></div>
+  </div></div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div class="kicker">About Dr. Ayesha Watson</div><h2>A purpose-driven leader committed to people and possibility.</h2><p>A career rooted in service, collaboration, and creating pathways for people to thrive.</p></div>
+    <div class="aboutgrid">
+      <div class="about-copy">
+        <p>Ayesha Watson is a nonprofit executive, behavioral health professional, educator, author, coach, and performing arts advocate with more than two decades of experience supporting youth, families, and communities. Her work brings together education, mental health awareness, workforce development, mentorship, and the arts.</p>
+        <p>As founder and executive leader of 5678 Dance Now Inc. and Exploring Your Purpose, Ayesha has helped build community-centered programs that connect underserved families with resources, youth enrichment, academic support, career readiness, food and clothing assistance, and life-skills development.</p>
+        <p>Her professional background spans state and community human-services systems, behavioral health, vocational rehabilitation, supported employment, program compliance, nonprofit development, and higher education. She is passionate about helping people identify their strengths, access opportunity, and move toward a more stable and empowered future.</p>
+        <div class="quote">“Empowering people means creating opportunities for them to discover their purpose, build confidence, and move forward.”</div>
+        <div class="pillrow"><span class="pill">Community Advocacy</span><span class="pill">Youth Development</span><span class="pill">Behavioral Health</span><span class="pill">Workforce Development</span><span class="pill">Performing Arts</span></div>
+      </div>
+      <aside class="featurebox"><h3>Areas of Impact</h3><ul><li>Youth mentorship, dance education, and academic enrichment</li><li>Behavioral health education and family support</li><li>Supported employment and vocational rehabilitation</li><li>Nonprofit leadership and community partnerships</li><li>Career readiness and life-skills development</li><li>Public speaking, training, and professional development</li></ul></aside>
+    </div>
+  </div></section>
+
+  <section class="soft" id="expertise"><div class="wrap">
+    <div class="section-head"><div class="kicker">Professional Focus</div><h2>Experience that bridges systems, services, and community.</h2><p>A multidisciplinary approach focused on practical support, access, and lasting impact.</p></div>
+    <div class="cards">
+      <article class="card"><div class="num">01</div><h3>Behavioral Health & Human Services</h3><p>Behavioral support, case management, assessments, family advocacy, service coordination, and mental health awareness.</p></article>
+      <article class="card"><div class="num">02</div><h3>Vocational Rehabilitation</h3><p>Supported employment, job coaching, work evaluations, vocational assessments, job search assistance, and job retention.</p></article>
+      <article class="card"><div class="num">03</div><h3>Nonprofit Leadership</h3><p>Program design, community partnerships, grant-funded initiatives, organizational development, and service delivery.</p></article>
+      <article class="card"><div class="num">04</div><h3>Education & Training</h3><p>College instruction, workshops, presentations, symposiums, statewide meetings, and professional training.</p></article>
+      <article class="card"><div class="num">05</div><h3>Youth & Family Development</h3><p>Mentoring, academic support, life skills, violence prevention, family engagement, and youth enrichment.</p></article>
+      <article class="card"><div class="num">06</div><h3>Arts & Wellness</h3><p>Dance, performing arts, cultural expression, confidence-building, and creative approaches to youth empowerment.</p></article>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="wrap">
+    <div class="section-head"><div class="kicker">Career Experience</div><h2>A record of service across public, nonprofit, and community systems.</h2><p>Selected roles and responsibilities from Ayesha’s professional résumé.</p></div>
+    <div class="timeline">
+      <article class="job"><h3>Integrity Investigator — Integrity Unit</h3><div class="meta">Georgia Department of Labor · Atlanta, Georgia | March 2025 – Present</div><ul><li>Investigates unemployment insurance fraud, including improper benefit claims and tax-related fraud.</li><li>Analyzes claimant and employer records, conducts interviews, gathers evidence, and prepares case documentation.</li><li>Collaborates with legal teams, government agencies, and internal departments on program integrity and restitution.</li><li>Supports public education and internal training on fraud prevention.</li></ul></article>
+      <article class="job"><h3>DHS Service Provider / Contractor</h3><div class="meta">5678 Dance Now Inc. / Exploring Your Purpose · Georgia | March 2022 – Present</div><ul><li>Delivers contracted support services for individuals and families through Georgia human-services programs.</li><li>Provides supported employment, job coaching, vocational rehabilitation, behavioral support, and parent-aide services.</li><li>Assists with housing stability, assessments, transportation, and coordination with DFCS case managers and community partners.</li><li>Maintains service documentation, reports, and invoices in accordance with program requirements.</li></ul></article>
+      <article class="job"><h3>Social Service Provider</h3><div class="meta">Georgia Department of Juvenile Justice | July 2024 – December 2024</div><p>Provided policy and management guidance for juvenile programs, coordinated and evaluated services for compliance, and developed stakeholder relationships to align community resources with program goals.</p></article>
+      <article class="job"><h3>Fidelity / Compliance Reviewer — Regions 1, 3 & 6</h3><div class="meta">Georgia Department of Behavioral Health & Developmental Disabilities | June 2015 – February 2019</div><ul><li>Led IPS Supported Employment model fidelity reviews in support of Department of Justice requirements.</li><li>Provided technical assistance and compliance training to providers, directors, CFOs, and Community Service Boards.</li><li>Produced program evaluation reports and developed tools, protocols, and technical guidance.</li></ul></article>
+      <article class="job"><h3>ACT Social Service Specialist / Vocational Rehabilitation Specialist (Manager)</h3><div class="meta">Georgia Rehabilitation Outreach, Inc. | March 2010 – June 2015</div><p>Conducted assessments, developed individualized employment plans, delivered job counseling and vocational training, and trained new vocational rehabilitation staff.</p></article>
+      <article class="job"><h3>Employment Specialist / Intake Coordinator</h3><div class="meta">Community Friendship, Inc. | April 2007 – March 2011</div><p>Supported job placement for individuals with mental health challenges, delivered job-readiness coaching, developed rehabilitation plans, and coordinated outreach with referral sources.</p></article>
+      <article class="job"><h3>Direct Care Worker</h3><div class="meta">West Care of Georgia · Stone Mountain, Georgia | April 2004 – August 2007</div><p>Provided case management and assessment services for foster children, coordinated treatment and DFCS supports, and participated in staff training and advisory councils.</p></article>
+      <article class="job"><h3>Resident Advocate</h3><div class="meta">Community Friendship, Inc. · Atlanta, Georgia | February 2002 – March 2007</div><p>Supported adults with disabilities in group-home settings and coordinated with case managers and healthcare providers.</p></article>
+      <article class="job"><h3>Behavior Aide</h3><div class="meta">Chris Kids, Inc. · Atlanta, Georgia | July 2005 – March 2006</div><p>Delivered individual behavior interventions for children with emotional disabilities, maintained documentation, and conducted behavioral evaluations.</p></article>
+    </div>
+  </div></section>
+
+
+  <section class="soft" id="career-scope"><div class="wrap">
+    <div class="section-head"><div class="kicker">Career Experience & Professional Contributions</div><h2>Public service, behavioral health, workforce development, and community care.</h2><p>Additional responsibilities and accomplishments reflected in Ayesha’s professional résumé and curriculum vitae.</p></div>
+    <div class="split">
+      <div class="panel"><h3>Georgia Department of Labor — Integrity Unit</h3><p><strong>Integrity Investigator | March 2025–Present</strong></p><ul><li>Investigates unemployment insurance fraud, including improper benefit claims and tax-related fraud.</li><li>Analyzes claimant and employer records to identify potential fraudulent activity and protect program integrity.</li><li>Conducts interviews, gathers evidence, and prepares case documentation for prosecution or recovery.</li><li>Collaborates with legal teams, state and federal agencies, and internal departments to pursue restitution.</li><li>Provides public education and internal training on fraud prevention and unemployment insurance integrity.</li></ul></div>
+      <div class="panel"><h3>Georgia DHS Contracted Services</h3><p><strong>Service Provider | March 2022–Present</strong></p><ul><li>Provides supported employment, job coaching, vocational rehabilitation, and job-retention support.</li><li>Supports individuals and families with housing stability, behavioral support, and parent-aide services.</li><li>Coordinates assessments, drug testing, transportation, and services aligned with case plans.</li><li>Works with DFCS case managers, law enforcement, and community agencies.</li><li>Maintains case documentation, required reports, and invoices in accordance with agency guidelines.</li></ul></div>
+      <div class="panel"><h3>Georgia Department of Juvenile Justice</h3><p><strong>Social Service Provider | July 2024–December 2024</strong></p><ul><li>Provided policy and management guidance for juvenile programs.</li><li>Coordinated and evaluated services to support compliance with program standards.</li><li>Built stakeholder relationships and aligned community resources with program goals.</li></ul></div>
+      <div class="panel"><h3>Georgia DBHDD — Fidelity & Compliance</h3><p><strong>Fidelity / Compliance Reviewer, Regions 1, 3 & 6 | June 2015–February 2019</strong></p><ul><li>Led IPS Supported Employment model fidelity reviews in support of Department of Justice requirements.</li><li>Provided technical assistance and compliance training to service providers, directors, CFOs, and Community Service Boards.</li><li>Produced annual and monthly program evaluation reports.</li><li>Developed standardized tools, protocols, technical tips, and review documents to improve service delivery.</li></ul></div>
+      <div class="panel"><h3>Georgia Rehabilitation Outreach, Inc.</h3><p><strong>ACT Social Service Specialist / Vocational Rehabilitation Specialist (Manager) | March 2010–June 2015</strong></p><ul><li>Conducted assessments and developed individualized employment plans.</li><li>Delivered job counseling and vocational training.</li><li>Trained new vocational rehabilitation staff.</li></ul></div>
+      <div class="panel"><h3>Earlier Human Services Experience</h3><ul><li><strong>Community Friendship, Inc.:</strong> Employment Specialist / Intake Coordinator (April 2007–March 2011); Resident Advocate (February 2002–March 2007).</li><li><strong>West Care of Georgia:</strong> Direct Care Worker (April 2004–August 2007), supporting foster children through case management, assessments, treatment planning, and DFCS coordination.</li><li><strong>Chris Kids, Inc.:</strong> Behavior Aide (July 2005–March 2006), delivering one-to-one behavior interventions and maintaining evaluations and documentation.</li></ul></div>
+    </div>
+  </div></section>
+
+  <section class="soft" id="leadership"><div class="wrap">
+    <div class="section-head"><div class="kicker">Leadership & Community Impact</div><h2>Building programs and partnerships that open doors.</h2><p>Through nonprofit leadership, civic engagement, education, and the arts, Ayesha works to strengthen the communities she serves.</p></div>
+    <div class="split">
+      <div class="panel"><h3>Nonprofit & Program Leadership</h3><ul><li>Founder and executive leader of 5678 Dance Now Inc. / Exploring Your Purpose.</li><li>Leads youth development, dance education, mentoring, academic support, and life-skills initiatives.</li><li>Community services include food pantry distribution, clothing closet support, toy giveaways, and career training.</li><li>Builds partnerships with community organizations, educational institutions, and public agencies.</li><li>Experience securing and administering local, state, and federal program funding.</li><li>Contract and provider experience includes Medicaid, Humana, Social Security Ticket to Work, Georgia Vocational Rehabilitation subcontracted services, and Georgia DHS / DFCS-related services.</li><li>Georgia Vocational Rehabilitation services include job readiness, work evaluations, school-to-work transition support for young adults, job searching, vocational assessment development, and job retention.</li><li>Program areas include youth enrichment, community arts, behavioral health education, violence prevention, and family engagement.</li></ul></div>
+      <div class="panel"><h3>Public Speaking & Statewide Training</h3><ul><li>Conference presentations and training for behavioral health and human-services audiences in Georgia and Canada.</li><li>Topics include supported employment, housing, benefits, healthcare benefits, forensic services, peer support, mental health awareness, and Social Security benefits.</li><li>Presented and hosted symposiums, statewide coalition meetings, and Supported Employment Georgia statewide retreats.</li><li>Contributed to statewide standardized fidelity-review documents for Regions 1–6 to support Department of Justice requirements.</li><li>Experience in case management, vocational rehabilitation, and behavioral health program implementation.</li></ul></div>
+      <div class="panel"><h3>Education & Performing Arts</h3><ul><li>Adjunct instructional staff in Psychology at Morris Brown College, contributing to the academic development of future leaders.</li><li>Teaching and instructional work includes child and adolescent development and psychology-related coursework.</li><li>Dance coach and coordinator at Miller Grove High School.</li><li>HBCU adjudicator.</li><li>Former member of the Dance Divas performance team (1995–1997).</li><li>Performed during the 1996 Summer Olympics in Atlanta.</li><li>First cheerleader mascot at South DeKalb High School in 1987.</li></ul></div>
+      <div class="panel"><h3>Civic Leadership & Recognition</h3><ul><li><strong>NAACP Patricia Jones Community Service Award Recipient.</strong></li><li><strong>NAACP Youth Chair, DeKalb County.</strong></li><li><strong>National Action Network — East Metro Atlanta Chapter:</strong> Charter President, Board Member, and Chapter Member (2025–Present).</li></ul></div><div class="panel"><h3>Civic & Organizational Service</h3><ul><li>Former NCNW Youth Chair, National Council of Negro Women (DeKalb County).</li><li>NAACP Youth Chair, DeKalb County, with executive board leadership in NAACP Youth Council initiatives.</li><li>National Action Network — East Metro Atlanta Chapter: Charter President, Board Member, and Chapter Member | 2025–Present.</li><li>Executive Board leadership with Stockbridge Youth Council initiatives.</li><li>Appointed to the City of Stockbridge Youth Council Advisory Committee (December 2022).</li><li>Committed to advocacy, mentorship, youth leadership, and community empowerment.</li></ul></div>
+    </div>
+    <div style="margin-top:22px" class="pillrow"><span class="pill">NAACP Patricia Jones Community Service Award Recipient</span><span class="pill">Invest Clayton 500 Momentum Business Recipient</span><span class="pill">Atlanta-Fulton County Recreation Grant Recipient</span><span class="pill">Fulton & Clayton County Proclamations · 2026</span></div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-head"><div class="kicker">Education & Professional Development</div><h2>Learning in service of leadership.</h2><p>Academic background and continuing doctoral studies.</p></div>
+    <div class="cards">
+      <article class="card"><div class="num">01</div><h3>Jacksonville Theological Seminary</h3><p>Doctoral studies in Christian Counseling. Confirm the formal award date and exact degree title before presenting it as conferred.</p></article>
+      <article class="card"><div class="num">02</div><h3>Capella University</h3><p>Ph.D. in Psychology — in progress, 2023–Present, as listed on the résumé. Graduate education in General Psychology / Human Behavior is also reflected in the supplied CV and biography.</p></article>
+      <article class="card"><div class="num">03</div><h3>Master of Science — Human Behavior</h3><p>Capella University. The professional biography identifies 2013; the résumé contains different date and degree wording, so the official transcript should govern the final published detail.</p></article>
+      <article class="card"><div class="num">04</div><h3>Bachelor of Science — Therapeutic Recreation</h3><p>Morris Brown College, 2001.</p></article>
+      <article class="card"><div class="num">05</div><h3>Clinical / Field Experience</h3><p>Internship — Georgia Regional Hospital, 2001.</p></article>
+    </div>
+  </div></section>
+
+
+  <section id="service"><div class="wrap">
+    <div class="section-head"><div class="kicker">Community Service & Volunteerism</div><h2>Service that reaches beyond the title.</h2><p>A continuing commitment to food access, family support, faith-community partnerships, youth enrichment, and practical assistance for neighbors in need.</p></div>
+    <div class="split">
+      <div class="panel"><h3>Community Service Organizations</h3><ul><li><strong>Community Food Bank / Atlanta Community Food Bank:</strong> Food-bank support and community food distribution, including helping move food resources to people in need.</li><li><strong>Reaching Beyond the Stars:</strong> Community service and outreach participation.</li><li><strong>Morrow Church:</strong> Church-based community support and service participation.</li><li><strong>Additional community outreach:</strong> Volunteer support connected to food assistance, families, and local community needs.</li></ul></div>
+      <div class="panel"><h3>Service Record Summary</h3><p><strong>156 estimated volunteer hours</strong></p><p>Community service summary beginning January 2025, compiled for recognition and service documentation. The total reflects the previously prepared estimated-hours summary and should be checked against sign-in sheets or organization confirmations before use as an independently verified record.</p><p>Service themes include food pantry support, food collection and distribution, outreach, and helping community organizations serve residents and families.</p></div>
+    </div>
+  </div></section>
+
+  <section class="soft" id="books"><div class="wrap">
+    <div class="section-head"><div class="kicker">Author & Publications</div><h2>Practical guidance for families and personal growth.</h2><p>Ayesha’s writing reflects her commitment to helping parents, strengthening families, and supporting educational opportunity.</p></div>
+    <div class="bookgrid">
+      <article class="book"><div class="bookmark">01</div><div><h3>Helping Parents Get Their Children Into College: A Roadmap to Success</h3><p>A practical resource designed to help families navigate the path to higher education and prepare students for college.</p></div></article>
+      <article class="book"><div class="bookmark">02</div><div><h3>The Baby Mama: Tips to Co-Parenting and Moving On</h3><p>A relationship and parenting guide encouraging healthy co-parenting, personal growth, and moving forward.</p></div></article>
+      <article class="book"><div class="bookmark">03</div><div><h3>My Mind Matters: Mental Health Tips for Kids</h3><p>A children’s mental-health resource created to introduce positive mental wellness concepts to young readers.</p></div></article>
+    </div>
+  </div></section>
+
+  <section class="contact" id="contact"><div class="wrap">
+    <div class="section-head"><div class="kicker">Connect</div><h2>Let’s work together to create meaningful impact.</h2><p>For speaking engagements, training, community partnerships, nonprofit collaboration, and professional inquiries, please get in touch.</p></div>
+    <div class="contactgrid">
+      <div>
+        <div class="contactitem"><small>Phone</small><a href="tel:+17703696999">770-369-6999</a></div>
+        <div class="contactitem"><small>Email</small><a href="mailto:exploringyourpurpose@gmail.com">exploringyourpurpose@gmail.com</a></div>
+        <div class="contactitem"><small>Location</small><span>Decatur, Georgia · Serving the Atlanta Metro area</span></div>
+        <div class="contactitem"><small>Organization</small><a href="https://exploringyourpurpose.com" target="_blank" rel="noopener">Exploring Your Purpose</a></div>
+      </div>
+      <div class="contact-cta"><h3>Purpose. People. Progress.</h3><p>Ayesha believes that strong communities are built when people have access to support, education, meaningful work, creative expression, and the opportunity to reach their potential.</p><a class="btn primary" href="mailto:exploringyourpurpose@gmail.com?subject=Professional%20Inquiry%20for%20Ayesha%20Watson">Send an Email</a></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year">2026</span> <strong>Dr. Ayesha Watson</strong>. All rights reserved.</span><span>Professional Profile • Education • Community Impact</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));</script>
+</body>
+</html>
